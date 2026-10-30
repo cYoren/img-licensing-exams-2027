@@ -1,0 +1,19 @@
+# Medical licensing exams for international doctors (2027)
+
+A plain reference table of the licensing exams international medical graduates (IMGs) sit in the UK, Australia, Canada, Germany, France and Italy, with free practice questions and a full guide for each. Maintained by [Medhub](https://medhub.one).
+
+| Exam | Country | Format | Attempts | Free practice questions | Full guide |
+|---|---|---|---|---|---|
+| PLAB 1 | United Kingdom | 180 single best answer questions, mapped to the MLA | 4, a fifth only on application to the GMC | [PLAB 1 questions](https://medhub.one/practice/plab-1) | [GMC and PLAB guide](https://medhub.one/platforms/uk-med/plab-gmc-registration-guide) |
+| PLAB 2 | United Kingdom | 16 station OSCE, 8 minutes each, in Manchester; pass within 2 years of PLAB 1 | 4, a fifth only on application to the GMC | [PLAB 1 questions](https://medhub.one/practice/plab-1) | [PLAB 2 guide](https://medhub.one/blog/uk-plab-2-guide) |
+| AMC CAT MCQ | Australia | 150 computer adaptive questions (120 scored), 3.5 hours, pass mark 250 of 500 | See AMC | [AMC MCQ questions](https://medhub.one/practice/amc-mcq) | [AMC exam guide](https://medhub.one/blog/australia-amc-exam-guide) |
+| AMC Clinical | Australia | Clinical OSCE after the MCQ, or workplace based assessment | See AMC | [AMC MCQ questions](https://medhub.one/practice/amc-mcq) | [AMC Clinical guide](https://medhub.one/blog/australia-amc-clinical-guide) |
+| MCCQE Part I | Canada | Computer based exam, required before CaRMS for most IMGs | See MCC | [MCCQE Part I questions](https://medhub.one/practice/mccqe-part-1) | [Canada residency guide](https://medhub.one/blog/canada-img-residency-match-guide) |
+| NAC OSCE | Canada | 12 stations (2 unscored), 11 minutes each, spring and fall | See MCC | [MCCQE Part I questions](https://medhub.one/practice/mccqe-part-1) | [NAC OSCE guide](https://medhub.one/blog/canada-nac-osce-guide) |
+| Kenntnisprüfung | Germany | Oral-practical exam with a real patient, in German, 60 to 90 minutes | 3 in total | [Kenntnisprüfung questions](https://medhub.one/practice/kenntnispruefung) | [Kenntnisprüfung guide](https://medhub.one/blog/germany-kenntnispruefung-guide) |
+| EVC (PAE) | France | Written knowledge tests of the PAE route for non-EU doctors | See CNG | [EVC questions](https://medhub.one/practice/evc) | [Guide EVC](https://medhub.one/fr/guide-evc) |
+| Concorso SSM / Esame di Stato | Italy | National exams for specialty training and licensing | See MUR | [Concorso SSM questions](https://medhub.one/practice/concorso-ssm) | [Guida Esame di Stato](https://medhub.one/it/guida-esame-di-stato) |
+
+Fees and dates change every year. Always confirm them with the regulator (GMC, AMC, MCC, your Landesprüfungsamt, CNG or MUR) before you book.
+
+Corrections are welcome: open an issue or email contact@medhub.one.
