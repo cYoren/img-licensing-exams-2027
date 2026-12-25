@@ -1,3 +1,5 @@
+<!-- Status: current for 2027, expires end of 2027. Last verified: 2026-12-25 (docs cleanup classification only; exam facts were not re-verified against regulators). Owner: README.md as pointer table; regulators own exam rules, medhub.one owns the linked questions and guides. Index and write rules: AGENTS.md. -->
+
 # Medical licensing exams for international doctors (2027)
 
 A plain reference table of the licensing exams international medical graduates (IMGs) sit in the UK, Australia, Canada, Germany, France and Italy, with free practice questions and a full guide for each. Maintained by [Medhub](https://medhub.one).
