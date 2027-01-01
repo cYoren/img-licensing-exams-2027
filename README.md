@@ -18,4 +18,19 @@ A plain reference table of the licensing exams international medical graduates (
 
 Fees and dates change every year. Always confirm them with the regulator (GMC, AMC, MCC, your Landesprüfungsamt, CNG or MUR) before you book.
 
+## Who this is for
+
+Doctors who trained in one country and want to practise or enter residency
+training in another: international medical graduates (IMGs) comparing the
+UK PLAB and GMC registration route, Australia's AMC exams, Canada's MCCQE
+Part I and NAC OSCE, Germany's Kenntnisprüfung, France's EVC (PAE route)
+and Italy's Concorso SSM and Esame di Stato. Each row links free practice
+questions and a full guide, so you can compare exam format and attempts in
+one place before committing to a country.
+
+## License
+
+CC BY 4.0, see [LICENSE](LICENSE). Copyright 2026 Gustavo Marcelino
+(medhub). Share and adapt it with credit to Gustavo Marcelino (medhub).
+
 Corrections are welcome: open an issue or email contact@medhub.one.
